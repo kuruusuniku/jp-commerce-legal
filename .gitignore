@@ -1,0 +1,13 @@
+# データ(Releases の legal-ai-data-*.tar.gz で配布 / fetch スクリプトで再取得)
+/corpus/
+/index/
+legal-ai-data-*.tar.gz*
+
+# 個別案件(テンプレート以外は公開しない)
+/matters/*
+!/matters/_template/
+
+.venv/
+__pycache__/
+*.pyc
+.DS_Store

@@ -1,0 +1,407 @@
+{
+ "_comment": "裁判所 裁判例検索への問い合わせ。q1=全文検索語(OR), q2=絞り込み語(AND)。kind: all=統合検索 / supreme=最高裁判例集 / high=高裁判例集 / lower=下級裁速報 / ip=知財。取得したPDF本文でq1/q2の出現数を数えて関連度を採点し、topicごとに上位keep件を採用する。",
+ "keep_per_topic": 8,
+ "min_score": 3,
+ "pages": 2,
+ "queries": [
+  {
+   "topic": "tsuhan",
+   "kind": "all",
+   "q1": "特定商取引",
+   "q2": "通信販売"
+  },
+  {
+   "topic": "tsuhan",
+   "kind": "all",
+   "q1": "特定商取引法",
+   "q2": "広告"
+  },
+  {
+   "topic": "tsuhan",
+   "kind": "all",
+   "q1": "通信販売",
+   "q2": "返品"
+  },
+  {
+   "topic": "tsuhan",
+   "kind": "all",
+   "q1": "定期購入",
+   "q2": "特定商取引"
+  },
+  {
+   "topic": "tsuhan",
+   "kind": "all",
+   "q1": "特定商取引法",
+   "q2": "誇大広告"
+  },
+  {
+   "topic": "tsuhan",
+   "kind": "all",
+   "q1": "特定商取引",
+   "q2": "解除"
+  },
+  {
+   "topic": "shohisha_keiyaku",
+   "kind": "all",
+   "q1": "消費者契約法",
+   "q2": "利用規約"
+  },
+  {
+   "topic": "shohisha_keiyaku",
+   "kind": "all",
+   "q1": "消費者契約法",
+   "q2": "インターネット"
+  },
+  {
+   "topic": "shohisha_keiyaku",
+   "kind": "all",
+   "q1": "消費者契約法",
+   "q2": "免責"
+  },
+  {
+   "topic": "shohisha_keiyaku",
+   "kind": "all",
+   "q1": "消費者契約法",
+   "q2": "キャンセル"
+  },
+  {
+   "topic": "shohisha_keiyaku",
+   "kind": "supreme",
+   "q1": "消費者契約法",
+   "q2": ""
+  },
+  {
+   "topic": "denshi_keiyaku",
+   "kind": "all",
+   "q1": "電子消費者契約",
+   "q2": ""
+  },
+  {
+   "topic": "denshi_keiyaku",
+   "kind": "all",
+   "q1": "誤表示",
+   "q2": "ウェブサイト"
+  },
+  {
+   "topic": "denshi_keiyaku",
+   "kind": "all",
+   "q1": "価格",
+   "q2": "誤表示"
+  },
+  {
+   "topic": "keihyo",
+   "kind": "all",
+   "q1": "景品表示法",
+   "q2": "優良誤認"
+  },
+  {
+   "topic": "keihyo",
+   "kind": "all",
+   "q1": "景品表示法",
+   "q2": "有利誤認"
+  },
+  {
+   "topic": "keihyo",
+   "kind": "all",
+   "q1": "不当景品類及び不当表示防止法",
+   "q2": "課徴金"
+  },
+  {
+   "topic": "keihyo",
+   "kind": "all",
+   "q1": "景品表示法",
+   "q2": "二重価格"
+  },
+  {
+   "topic": "keihyo",
+   "kind": "all",
+   "q1": "景品表示法",
+   "q2": "広告"
+  },
+  {
+   "topic": "keihyo",
+   "kind": "supreme",
+   "q1": "景品表示法",
+   "q2": ""
+  },
+  {
+   "topic": "kojin_joho",
+   "kind": "all",
+   "q1": "個人情報",
+   "q2": "漏えい"
+  },
+  {
+   "topic": "kojin_joho",
+   "kind": "all",
+   "q1": "個人情報",
+   "q2": "不正アクセス"
+  },
+  {
+   "topic": "kojin_joho",
+   "kind": "all",
+   "q1": "個人情報保護法",
+   "q2": "ウェブサイト"
+  },
+  {
+   "topic": "kojin_joho",
+   "kind": "all",
+   "q1": "個人情報",
+   "q2": "第三者提供"
+  },
+  {
+   "topic": "kojin_joho",
+   "kind": "supreme",
+   "q1": "個人情報",
+   "q2": "損害賠償"
+  },
+  {
+   "topic": "kojin_joho",
+   "kind": "supreme",
+   "q1": "プライバシー",
+   "q2": "インターネット"
+  },
+  {
+   "topic": "hasshinsha",
+   "kind": "all",
+   "q1": "発信者情報",
+   "q2": "開示"
+  },
+  {
+   "topic": "hasshinsha",
+   "kind": "all",
+   "q1": "発信者情報開示",
+   "q2": "口コミ"
+  },
+  {
+   "topic": "hasshinsha",
+   "kind": "all",
+   "q1": "発信者情報",
+   "q2": "レビュー"
+  },
+  {
+   "topic": "hasshinsha",
+   "kind": "supreme",
+   "q1": "発信者情報",
+   "q2": ""
+  },
+  {
+   "topic": "meiyo",
+   "kind": "all",
+   "q1": "名誉毀損",
+   "q2": "口コミ"
+  },
+  {
+   "topic": "meiyo",
+   "kind": "all",
+   "q1": "名誉毀損",
+   "q2": "レビュー"
+  },
+  {
+   "topic": "meiyo",
+   "kind": "all",
+   "q1": "名誉毀損",
+   "q2": "インターネット"
+  },
+  {
+   "topic": "meiyo",
+   "kind": "supreme",
+   "q1": "名誉毀損",
+   "q2": "インターネット"
+  },
+  {
+   "topic": "chosaku",
+   "kind": "all",
+   "q1": "著作権",
+   "q2": "ECサイト"
+  },
+  {
+   "topic": "chosaku",
+   "kind": "all",
+   "q1": "著作権",
+   "q2": "商品画像"
+  },
+  {
+   "topic": "chosaku",
+   "kind": "all",
+   "q1": "著作権",
+   "q2": "通販"
+  },
+  {
+   "topic": "chosaku",
+   "kind": "all",
+   "q1": "著作権侵害",
+   "q2": "ウェブサイト"
+  },
+  {
+   "topic": "chosaku",
+   "kind": "supreme",
+   "q1": "著作権",
+   "q2": "インターネット"
+  },
+  {
+   "topic": "shohyo",
+   "kind": "all",
+   "q1": "商標権",
+   "q2": "ECモール"
+  },
+  {
+   "topic": "shohyo",
+   "kind": "all",
+   "q1": "商標権",
+   "q2": "出品"
+  },
+  {
+   "topic": "shohyo",
+   "kind": "all",
+   "q1": "商標権",
+   "q2": "インターネット"
+  },
+  {
+   "topic": "shohyo",
+   "kind": "all",
+   "q1": "商標",
+   "q2": "並行輸入"
+  },
+  {
+   "topic": "shohyo",
+   "kind": "supreme",
+   "q1": "商標",
+   "q2": ""
+  },
+  {
+   "topic": "fukyo",
+   "kind": "all",
+   "q1": "不正競争防止法",
+   "q2": "ECサイト"
+  },
+  {
+   "topic": "fukyo",
+   "kind": "all",
+   "q1": "不正競争",
+   "q2": "ドメイン"
+  },
+  {
+   "topic": "fukyo",
+   "kind": "all",
+   "q1": "不正競争防止法",
+   "q2": "形態模倣"
+  },
+  {
+   "topic": "fukyo",
+   "kind": "all",
+   "q1": "不正競争防止法",
+   "q2": "誤認惹起"
+  },
+  {
+   "topic": "yakkan",
+   "kind": "all",
+   "q1": "定型約款",
+   "q2": "利用規約"
+  },
+  {
+   "topic": "yakkan",
+   "kind": "all",
+   "q1": "利用規約",
+   "q2": "変更"
+  },
+  {
+   "topic": "yakkan",
+   "kind": "all",
+   "q1": "約款",
+   "q2": "ウェブサイト"
+  },
+  {
+   "topic": "credit",
+   "kind": "all",
+   "q1": "クレジットカード",
+   "q2": "不正利用"
+  },
+  {
+   "topic": "credit",
+   "kind": "all",
+   "q1": "割賦販売法",
+   "q2": "通信販売"
+  },
+  {
+   "topic": "yakkiho",
+   "kind": "all",
+   "q1": "薬機法",
+   "q2": "広告"
+  },
+  {
+   "topic": "yakkiho",
+   "kind": "all",
+   "q1": "医薬品医療機器等法",
+   "q2": "広告"
+  },
+  {
+   "topic": "platform",
+   "kind": "all",
+   "q1": "ショッピングモール",
+   "q2": "出店者"
+  },
+  {
+   "topic": "platform",
+   "kind": "all",
+   "q1": "出店者",
+   "q2": "運営者"
+  },
+  {
+   "topic": "platform",
+   "kind": "all",
+   "q1": "優越的地位",
+   "q2": "プラットフォーム"
+  },
+  {
+   "topic": "platform",
+   "kind": "all",
+   "q1": "独占禁止法",
+   "q2": "出店者"
+  },
+  {
+   "topic": "meiwaku_mail",
+   "kind": "all",
+   "q1": "特定電子メール",
+   "q2": ""
+  },
+  {
+   "topic": "fusei_access",
+   "kind": "all",
+   "q1": "不正アクセス",
+   "q2": "個人情報"
+  },
+  {
+   "topic": "keiyaku_seiritsu",
+   "kind": "all",
+   "q1": "ウェブサイト",
+   "q2": "売買契約 成立"
+  },
+  {
+   "topic": "shitauke",
+   "kind": "all",
+   "q1": "下請代金支払遅延等防止法",
+   "q2": "ウェブサイト"
+  }
+ ],
+ "anchors": {
+  "tsuhan": "特定商取引|通信販売",
+  "shohisha_keiyaku": "消費者契約法",
+  "denshi_keiyaku": "電子消費者契約|誤表示|誤記載",
+  "keihyo": "景品表示法|不当景品類及び不当表示防止法|優良誤認|有利誤認",
+  "kojin_joho": "個人情報",
+  "hasshinsha": "発信者情報",
+  "meiyo": "名誉毀損|名誉棄損",
+  "chosaku": "著作権",
+  "shohyo": "商標",
+  "fukyo": "不正競争",
+  "yakkan": "約款|利用規約",
+  "credit": "割賦販売法|カード会員規約|加盟店",
+  "yakkiho": "薬機法|医薬品医療機器等法|薬事法|医薬品、医療機器等の品質",
+  "platform": "出店者|モール|プラットフォーム",
+  "meiwaku_mail": "特定電子メール|迷惑メール",
+  "fusei_access": "不正アクセス",
+  "keiyaku_seiritsu": "売買契約",
+  "shitauke": "下請"
+ },
+ "min_anchor": 2
+}
